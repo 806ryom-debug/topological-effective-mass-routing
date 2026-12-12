@@ -86,8 +86,8 @@ python self_normalized_sim.py --no-show
 
 ```text
 .
-├── README.md               # Japanese documentation
-├── README_en.md            # English documentation (this file)
+├── README_JA.md               # Japanese documentation
+├── README.md            # English documentation (this file)
 ├── requirements.txt        # Python dependencies
 ├── .gitignore              # Git ignore rules
 ├── sim_comparison.py       # 3-model comparison (Baseline / Static / Battery-Adaptive)
